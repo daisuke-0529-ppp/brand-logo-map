@@ -48,18 +48,18 @@
     "official_site_url": null,
     "logo_search_url": "https://www.google.com/search?q=Panasonic%20%E7%94%9F%E6%B4%BB%E5%AE%B6%E9%9B%BB%20%E5%85%AC%E5%BC%8F%20%E3%83%AD%E3%82%B4%20%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
     "commons_search_url": "https://commons.wikimedia.org/w/index.php?search=Panasonic%20logo&title=Special:MediaSearch&type=image",
-    "logo_status": "reference_only",
+    "logo_status": "reviewed_commons",
     "reference_icon_path": "reference_icons/B0002.svg",
     "reference_source_url": "https://github.com/simple-icons/simple-icons/tree/14.9.0/icons",
-    "official_logo_path": null,
-    "official_logo_source_url": null,
-    "rights_status": "unreviewed",
-    "dominant_hex": null,
-    "secondary_hex": null,
-    "hue_deg": null,
-    "saturation_pct": null,
-    "value_pct": null,
-    "color_analysis_status": "not_analyzed",
+    "official_logo_path": "logos/B0002.png",
+    "official_logo_source_url": "https://commons.wikimedia.org/wiki/File:Panasonic_logo_(Blue).svg",
+    "rights_status": "user_reviewed",
+    "dominant_hex": "#0056A8",
+    "secondary_hex": "#0056A7",
+    "hue_deg": 209.29,
+    "saturation_pct": 100.0,
+    "value_pct": 65.88,
+    "color_analysis_status": "measured_raster",
     "price_yen": null,
     "price_unit": null,
     "price_level": null,
@@ -77,7 +77,25 @@
     "sample_price_unit": "家電1点",
     "sample_price_level": 3,
     "sample_gender": "共通",
-    "sample_age": "幅広い"
+    "sample_age": "幅広い",
+    "logo_license": "Public domain",
+    "logo_license_url": "",
+    "logo_artist": "Crotalus horridus ,  Monaneko",
+    "logo_attribution": "",
+    "logo_credit": "Own work based on:  Panasonic logo.svg",
+    "logo_restrictions": "trademarked",
+    "logo_file_title": "File:Panasonic logo (Blue).svg",
+    "logo_reviewed": "2026-12-10",
+    "color_palette": [
+      {
+        "hex": "#0056A8",
+        "pct": 99.17
+      },
+      {
+        "hex": "#0056A7",
+        "pct": 0.83
+      }
+    ]
   },
   {
     "brand_id": "B0003",
@@ -3968,18 +3986,18 @@
     "official_site_url": null,
     "logo_search_url": "https://www.google.com/search?q=Google%20IT%E3%83%BBSNS%E3%83%BB%E6%A4%9C%E7%B4%A2%20%E5%85%AC%E5%BC%8F%20%E3%83%AD%E3%82%B4%20%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
     "commons_search_url": "https://commons.wikimedia.org/w/index.php?search=Google%20logo&title=Special:MediaSearch&type=image",
-    "logo_status": "reference_only",
+    "logo_status": "reviewed_commons",
     "reference_icon_path": "reference_icons/B0149.svg",
     "reference_source_url": "https://github.com/simple-icons/simple-icons/tree/14.9.0/icons",
-    "official_logo_path": null,
-    "official_logo_source_url": null,
-    "rights_status": "unreviewed",
-    "dominant_hex": null,
-    "secondary_hex": null,
-    "hue_deg": null,
-    "saturation_pct": null,
-    "value_pct": null,
-    "color_analysis_status": "not_analyzed",
+    "official_logo_path": "logos/B0149.png",
+    "official_logo_source_url": "https://commons.wikimedia.org/wiki/File:Google_2026_logo.svg",
+    "rights_status": "user_reviewed",
+    "dominant_hex": "#3186FF",
+    "secondary_hex": "#FC413D",
+    "hue_deg": 215.24,
+    "saturation_pct": 80.78,
+    "value_pct": 100.0,
+    "color_analysis_status": "measured_raster",
     "price_yen": null,
     "price_unit": null,
     "price_level": null,
@@ -3997,7 +4015,33 @@
     "sample_price_unit": "検索の利用",
     "sample_price_level": 1,
     "sample_gender": "共通",
-    "sample_age": "幅広い"
+    "sample_age": "幅広い",
+    "logo_license": "Public domain",
+    "logo_license_url": "",
+    "logo_artist": "Google LLC",
+    "logo_attribution": "",
+    "logo_credit": "https://www.google.com/  (with explaination about the font sourced from  Linkedin )",
+    "logo_restrictions": "trademarked",
+    "logo_file_title": "File:Google 2026 logo.svg",
+    "logo_reviewed": "2026-12-10",
+    "color_palette": [
+      {
+        "hex": "#3186FF",
+        "pct": 45.7
+      },
+      {
+        "hex": "#FC413D",
+        "pct": 30.9
+      },
+      {
+        "hex": "#FFBE00",
+        "pct": 15.25
+      },
+      {
+        "hex": "#00AF57",
+        "pct": 8.15
+      }
+    ]
   },
   {
     "brand_id": "B0150",
@@ -5208,18 +5252,18 @@
     "official_site_url": null,
     "logo_search_url": "https://www.google.com/search?q=TOYOTA%20%E8%87%AA%E5%8B%95%E8%BB%8A%E3%83%BB%E4%BA%8C%E8%BC%AA%20%E5%85%AC%E5%BC%8F%20%E3%83%AD%E3%82%B4%20%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
     "commons_search_url": "https://commons.wikimedia.org/w/index.php?search=TOYOTA%20logo&title=Special:MediaSearch&type=image",
-    "logo_status": "reference_only",
+    "logo_status": "reviewed_commons",
     "reference_icon_path": "reference_icons/B0195.svg",
     "reference_source_url": "https://github.com/simple-icons/simple-icons/tree/14.9.0/icons",
-    "official_logo_path": null,
-    "official_logo_source_url": null,
-    "rights_status": "unreviewed",
-    "dominant_hex": null,
+    "official_logo_path": "logos/B0195.png",
+    "official_logo_source_url": "https://commons.wikimedia.org/wiki/File:Toyota_carlogo.svg",
+    "rights_status": "user_reviewed",
+    "dominant_hex": "#EB0A1E",
     "secondary_hex": null,
-    "hue_deg": null,
-    "saturation_pct": null,
-    "value_pct": null,
-    "color_analysis_status": "not_analyzed",
+    "hue_deg": 354.67,
+    "saturation_pct": 95.74,
+    "value_pct": 92.16,
+    "color_analysis_status": "measured_raster",
     "price_yen": null,
     "price_unit": null,
     "price_level": null,
@@ -5237,7 +5281,21 @@
     "sample_price_unit": "新車1台",
     "sample_price_level": 3,
     "sample_gender": "共通",
-    "sample_age": "幅広い"
+    "sample_age": "幅広い",
+    "logo_license": "Public domain",
+    "logo_license_url": "",
+    "logo_artist": "Toyota Motor Corporation",
+    "logo_attribution": "",
+    "logo_credit": "https://en.wikipedia.org/wiki/File:Toyota.svg",
+    "logo_restrictions": "trademarked",
+    "logo_file_title": "File:Toyota carlogo.svg",
+    "logo_reviewed": "2026-12-10",
+    "color_palette": [
+      {
+        "hex": "#EB0A1E",
+        "pct": 100.0
+      }
+    ]
   },
   {
     "brand_id": "B0196",
